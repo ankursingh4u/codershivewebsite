@@ -5,6 +5,7 @@ import {
   Text,
   View,
   Link,
+  Image,
 } from "@react-pdf/renderer";
 import { styles, colors } from "./styles";
 import {
@@ -46,6 +47,10 @@ const SlideFooter = ({ pageNumber }: { pageNumber: number }) => (
 const CoverSlide = () => (
   <Page size="A4" orientation="landscape" style={styles.page}>
     <View style={[styles.container, styles.centered]}>
+      <Image
+        src="/logo.png"
+        style={{ width: 120, height: 120, marginBottom: 20, borderRadius: 60 }}
+      />
       <Text style={styles.coverTitle}>
         Coders<Text style={{ color: colors.primary }}>Hive</Text>
       </Text>

@@ -6,9 +6,11 @@ export const companyInfo = {
   motto: "Prosper With CodersHive - Your Centre of International Networks",
   website: "codershive.in",
   email: "hello@codershive.in",
-  phone: "+91 82792 87761",
-  address: "248 Hathi Khera, Ajmer, Rajasthan, 305001",
+  phone: "+91 70042 63564",
+  address: "248 Hathi Khera, Guru Bhog Aata Factory, Khsra Nm 1003, Hari Kripa, Ajmer, Rajasthan, 305001",
   gst: "08AATFC5639C1Z8",
+  workingDays: "Mon – Sat",
+  workingHours: "8 AM – 5 PM",
 };
 
 export const team = [
@@ -246,7 +248,7 @@ export const competitiveAdvantages = [
 ];
 
 export const fundingAsk = {
-  amount: "$500K - $1M",
+  amount: "₹20 Lakhs",
   useOfFunds: [
     { category: "Technology & Product", percentage: 30 },
     { category: "Sales & Marketing", percentage: 35 },
@@ -254,9 +256,9 @@ export const fundingAsk = {
     { category: "Operations", percentage: 10 },
   ],
   milestones: [
-    "100+ expansions in 12 months",
-    "Launch 2 new target markets (Canada, Australia)",
-    "Build self-serve platform for SMEs",
-    "Achieve ₹10Cr ARR",
+    "25+ global expansions in 12 months",
+    "Build client self-serve portal MVP",
+    "Establish 2 strategic partnerships",
+    "Achieve ₹1Cr revenue",
   ],
 };

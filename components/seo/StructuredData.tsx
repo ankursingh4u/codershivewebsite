@@ -9,21 +9,21 @@ export function OrganizationSchema() {
       "CodersHive helps Indian businesses expand globally to US, UK, UAE, and Singapore markets through international incorporation, cross-border payments, global infrastructure, and international marketing services.",
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Mumbai",
-      addressRegion: "Maharashtra",
+      streetAddress: "248 Hathi Khera, Guru Bhog Aata Factory, Khsra Nm 1003, Hari Kripa",
+      addressLocality: "Ajmer",
+      addressRegion: "Rajasthan",
+      postalCode: "305001",
       addressCountry: "IN",
     },
     contactPoint: {
       "@type": "ContactPoint",
-      telephone: "+91-98765-43210",
+      telephone: "+91-70042-63564",
       contactType: "customer service",
       email: "hello@codershive.in",
       availableLanguage: ["English", "Hindi"],
     },
     sameAs: [
-      "https://linkedin.com/company/codershive",
-      "https://twitter.com/codershive",
-      "https://instagram.com/codershive",
+      "https://www.instagram.com/codershivestudios/",
     ],
     areaServed: [
       { "@type": "Country", name: "India" },
