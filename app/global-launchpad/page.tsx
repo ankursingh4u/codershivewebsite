@@ -2,6 +2,8 @@ import { Metadata } from "next";
 import GlobalLaunchpadHero from "./GlobalLaunchpadHero";
 import HowItWorks from "@/components/sections/HowItWorks";
 import ServicePillars from "@/components/sections/ServicePillars";
+import Testimonials from "@/components/sections/Testimonials";
+import CaseStudies from "@/components/sections/CaseStudies";
 import FAQ from "@/components/sections/FAQ";
 import CTASection from "@/components/sections/CTASection";
 
@@ -28,6 +30,8 @@ export default function GlobalLaunchpadPage() {
       <GlobalLaunchpadHero />
       <HowItWorks />
       <ServicePillars />
+      <Testimonials />
+      <CaseStudies />
       <FAQ />
       <CTASection />
     </>
