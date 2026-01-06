@@ -99,25 +99,25 @@ export const marketOpportunity = {
 export const targetMarkets = [
   {
     country: "United States",
-    flag: "🇺🇸",
+    flag: "US",
     offerings: ["Delaware LLC/C-Corp", "Stripe Atlas", "US Bank Account"],
     timeline: "2-3 weeks",
   },
   {
     country: "United Kingdom",
-    flag: "🇬🇧",
+    flag: "UK",
     offerings: ["UK Ltd Company", "UK Bank Account", "VAT Registration"],
     timeline: "1-2 weeks",
   },
   {
     country: "United Arab Emirates",
-    flag: "🇦🇪",
+    flag: "UAE",
     offerings: ["Free Zone Setup", "UAE Bank Account", "Trade License"],
     timeline: "2-4 weeks",
   },
   {
     country: "Singapore",
-    flag: "🇸🇬",
+    flag: "SG",
     offerings: ["Pte Ltd Company", "SG Bank Account", "GST Registration"],
     timeline: "1-2 weeks",
   },

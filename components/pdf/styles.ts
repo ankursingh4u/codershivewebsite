@@ -278,9 +278,11 @@ export const styles = StyleSheet.create({
     marginVertical: 16,
   },
 
-  // Market flags
+  // Market flags (country codes)
   flag: {
-    fontSize: 32,
+    fontSize: 24,
+    fontWeight: "bold",
+    color: colors.primary,
     marginBottom: 8,
   },
 

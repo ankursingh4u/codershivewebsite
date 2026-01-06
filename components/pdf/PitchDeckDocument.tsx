@@ -48,7 +48,7 @@ const CoverSlide = () => (
   <Page size="A4" orientation="landscape" style={styles.page}>
     <View style={[styles.container, styles.centered]}>
       <Image
-        src="/logo.png"
+        src="https://codershivewebsite.vercel.app/logo.png"
         style={{ width: 120, height: 120, marginBottom: 20, borderRadius: 60 }}
       />
       <Text style={styles.coverTitle}>
@@ -433,16 +433,16 @@ const CompetitiveSlide = () => (
     <SlideHeader title="Why Us" />
     <View style={styles.container}>
       <Text style={styles.subtitle}>Our Competitive Advantage</Text>
-      <View style={{ marginTop: 16 }}>
+      <View style={{ marginTop: 12 }}>
         {competitiveAdvantages.map((advantage, index) => (
-          <View key={index} style={[styles.card, { marginBottom: 8 }]}>
+          <View key={index} style={[styles.cardSmall, { marginBottom: 6, padding: 10 }]}>
             <View style={styles.row}>
-              <View style={[styles.badge, { marginRight: 12 }]}>
+              <View style={[styles.badge, { marginRight: 10 }]}>
                 <Text style={styles.badgeText}>{index + 1}</Text>
               </View>
               <View style={{ flex: 1 }}>
-                <Text style={styles.subheading}>{advantage.title}</Text>
-                <Text style={styles.body}>{advantage.description}</Text>
+                <Text style={[styles.subheading, { marginBottom: 2, fontSize: 14 }]}>{advantage.title}</Text>
+                <Text style={[styles.body, { fontSize: 10 }]}>{advantage.description}</Text>
               </View>
             </View>
           </View>
