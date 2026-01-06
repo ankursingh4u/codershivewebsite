@@ -117,20 +117,20 @@ export default function Hero() {
             </div>
           </motion.div>
 
-          {/* Right content - Demo Video */}
+          {/* Right content - Demo Video (Instagram vertical 9:16) */}
           <motion.div
             initial={{ opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.2 }}
             className="relative hidden lg:block"
           >
-            <div className="relative w-full aspect-video max-w-xl mx-auto rounded-2xl overflow-hidden glass">
+            <div className="relative w-[320px] mx-auto rounded-2xl overflow-hidden glass" style={{ aspectRatio: '9/16' }}>
               <video
                 className="w-full h-full object-cover"
                 autoPlay
-                muted
                 loop
                 playsInline
+                controls
               >
                 <source src="/videos/india-goes-global.mp4" type="video/mp4" />
               </video>
