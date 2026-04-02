@@ -132,7 +132,7 @@ export default function Hero() {
                 playsInline
                 controls
               >
-                <source src="/videos/india-goes-global.mp4" type="video/mp4" />
+                <source src="/videos/codershive-global-systems-reel.mp4" type="video/mp4" />
               </video>
             </div>
           </motion.div>
