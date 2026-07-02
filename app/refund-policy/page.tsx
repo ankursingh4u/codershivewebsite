@@ -1,4 +1,6 @@
 import { Metadata } from "next";
+import CompanyDetails from "@/components/legal/CompanyDetails";
+import { companyInfo } from "@/lib/company-info";
 
 export const metadata: Metadata = {
   title: "Refund Policy",
@@ -10,9 +12,11 @@ export default function RefundPolicyPage() {
     <div className="min-h-screen py-20 lg:py-32">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <h1 className="text-4xl font-bold mb-8">Refund Policy</h1>
-        <p className="text-[#94A3B8] mb-8">Last updated: January 2025</p>
+        <p className="text-[#94A3B8] mb-8">Last updated: May 2026</p>
 
         <div className="prose prose-invert prose-lg max-w-none space-y-8">
+          <CompanyDetails />
+
           <section>
             <h2 className="text-2xl font-semibold text-white mb-4">1. Overview</h2>
             <p className="text-[#94A3B8]">
@@ -141,7 +145,7 @@ export default function RefundPolicyPage() {
             <h2 className="text-2xl font-semibold text-white mb-4">8. How to Request a Refund</h2>
             <p className="text-[#94A3B8]">To request a refund:</p>
             <ol className="list-decimal pl-6 text-[#94A3B8] space-y-2">
-              <li>Email your refund request to billing@codershive.in</li>
+              <li>Email your refund request to {companyInfo.billingEmail}</li>
               <li>Include your project ID, invoice number, and reason for refund request</li>
               <li>Our team will review and respond within 3 business days</li>
               <li>Approved refunds will be processed within the timelines mentioned in Section 6</li>
@@ -151,7 +155,7 @@ export default function RefundPolicyPage() {
           <section>
             <h2 className="text-2xl font-semibold text-white mb-4">9. Disputes</h2>
             <p className="text-[#94A3B8]">
-              If you disagree with our refund decision, you may escalate the matter by emailing legal@codershive.in. We will review the case and provide a final decision within 10 business days.
+              If you disagree with our refund decision, you may escalate the matter by emailing {companyInfo.legalEmail}. We will review the case and provide a final decision within 10 business days.
             </p>
           </section>
 
@@ -159,8 +163,12 @@ export default function RefundPolicyPage() {
             <h2 className="text-2xl font-semibold text-white mb-4">10. Contact Information</h2>
             <p className="text-[#94A3B8]">
               For refund inquiries:<br />
-              Email: billing@codershive.in<br />
-              For disputes: legal@codershive.in
+              Email: {companyInfo.billingEmail}<br />
+              For disputes: {companyInfo.legalEmail}<br />
+              General Email: {companyInfo.email}<br />
+              Phone: {companyInfo.phone}<br />
+              Registered Office: {companyInfo.registeredOffice}<br />
+              GST No: {companyInfo.gst}
             </p>
           </section>
         </div>

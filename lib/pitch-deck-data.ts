@@ -6,7 +6,7 @@ export const companyInfo = {
   motto: "Prosper With CodersHive - Your Centre of International Networks",
   website: "codershive.in",
   email: "hello@codershive.in",
-  phone: "+91 70042 63564",
+  phone: "+91 82792 87761",
   address: "248 Hathi Khera, Guru Bhog Aata Factory, Khsra Nm 1003, Hari Kripa, Ajmer, Rajasthan, 305001",
   gst: "08AATFC5639C1Z8",
   workingDays: "Mon – Sat",

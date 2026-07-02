@@ -1,4 +1,6 @@
 import { Metadata } from "next";
+import CompanyDetails from "@/components/legal/CompanyDetails";
+import { companyInfo } from "@/lib/company-info";
 
 export const metadata: Metadata = {
   title: "Terms & Conditions",
@@ -10,9 +12,11 @@ export default function TermsConditionsPage() {
     <div className="min-h-screen py-20 lg:py-32">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <h1 className="text-4xl font-bold mb-8">Terms & Conditions</h1>
-        <p className="text-[#94A3B8] mb-8">Last updated: January 2025</p>
+        <p className="text-[#94A3B8] mb-8">Last updated: May 2026</p>
 
         <div className="prose prose-invert prose-lg max-w-none space-y-8">
+          <CompanyDetails />
+
           <section>
             <h2 className="text-2xl font-semibold text-white mb-4">1. Introduction</h2>
             <p className="text-[#94A3B8]">
@@ -62,7 +66,7 @@ export default function TermsConditionsPage() {
           <section>
             <h2 className="text-2xl font-semibold text-white mb-4">5. Jurisdictional Clauses</h2>
             <ul className="list-disc pl-6 text-[#94A3B8] space-y-2">
-              <li>These Terms are governed by the laws of India, with exclusive jurisdiction in the courts of Mumbai, Maharashtra.</li>
+              <li>These Terms are governed by the laws of India, with exclusive jurisdiction in the courts of Ajmer, Rajasthan.</li>
               <li>For services rendered in international jurisdictions (US, UK, UAE, Singapore), local laws may apply to specific aspects of service delivery.</li>
               <li>Clients are responsible for ensuring their use of our services complies with laws in their home country and target markets.</li>
               <li>Tax obligations arising from international business activities remain the sole responsibility of the client.</li>
@@ -124,8 +128,11 @@ export default function TermsConditionsPage() {
               For questions regarding these Terms and Conditions, please contact us at:
             </p>
             <p className="text-[#94A3B8]">
-              Email: legal@codershive.in<br />
-              Address: Mumbai, Maharashtra, India
+              Email: {companyInfo.legalEmail}<br />
+              General Email: {companyInfo.email}<br />
+              Phone: {companyInfo.phone}<br />
+              Registered Office: {companyInfo.registeredOffice}<br />
+              GST No: {companyInfo.gst}
             </p>
           </section>
         </div>

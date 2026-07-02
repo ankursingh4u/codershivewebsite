@@ -1,4 +1,6 @@
 import { Metadata } from "next";
+import CompanyDetails from "@/components/legal/CompanyDetails";
+import { companyInfo } from "@/lib/company-info";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
@@ -10,9 +12,11 @@ export default function PrivacyPolicyPage() {
     <div className="min-h-screen py-20 lg:py-32">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <h1 className="text-4xl font-bold mb-8">Privacy Policy</h1>
-        <p className="text-[#94A3B8] mb-8">Last updated: January 2025</p>
+        <p className="text-[#94A3B8] mb-8">Last updated: May 2026</p>
 
         <div className="prose prose-invert prose-lg max-w-none space-y-8">
+          <CompanyDetails />
+
           <section>
             <h2 className="text-2xl font-semibold text-white mb-4">1. Introduction</h2>
             <p className="text-[#94A3B8]">
@@ -129,7 +133,7 @@ export default function PrivacyPolicyPage() {
               <li>Withdraw consent where processing is based on consent</li>
             </ul>
             <p className="text-[#94A3B8] mt-4">
-              To exercise these rights, contact us at privacy@codershive.in.
+              To exercise these rights, contact us at {companyInfo.privacyEmail}.
             </p>
           </section>
 
@@ -166,8 +170,11 @@ export default function PrivacyPolicyPage() {
             <h2 className="text-2xl font-semibold text-white mb-4">12. Contact Us</h2>
             <p className="text-[#94A3B8]">
               For privacy-related inquiries:<br />
-              Email: privacy@codershive.in<br />
-              Address: Mumbai, Maharashtra, India
+              Email: {companyInfo.privacyEmail}<br />
+              General Email: {companyInfo.email}<br />
+              Phone: {companyInfo.phone}<br />
+              Registered Office: {companyInfo.registeredOffice}<br />
+              GST No: {companyInfo.gst}
             </p>
           </section>
         </div>

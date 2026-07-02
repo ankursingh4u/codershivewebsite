@@ -1,9 +1,11 @@
+import { companyInfo } from "@/lib/company-info";
+
 export function OrganizationSchema() {
   const schema = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "CodersHive",
-    url: "https://codershive.in",
+    name: companyInfo.name,
+    url: companyInfo.website,
     logo: "https://codershive.in/logo.png",
     description:
       "CodersHive helps Indian businesses expand globally to US, UK, UAE, and Singapore markets through international incorporation, cross-border payments, global infrastructure, and international marketing services.",
@@ -17,13 +19,13 @@ export function OrganizationSchema() {
     },
     contactPoint: {
       "@type": "ContactPoint",
-      telephone: "+91-70042-63564",
+      telephone: companyInfo.phone,
       contactType: "customer service",
-      email: "hello@codershive.in",
+      email: companyInfo.email,
       availableLanguage: ["English", "Hindi"],
     },
     sameAs: [
-      "https://www.instagram.com/codershivestudios/",
+      companyInfo.instagram,
     ],
     areaServed: [
       { "@type": "Country", name: "India" },
@@ -49,7 +51,7 @@ export function ServiceSchema() {
     serviceType: "Global Business Expansion Consulting",
     provider: {
       "@type": "Organization",
-      name: "CodersHive",
+      name: companyInfo.name,
     },
     areaServed: [
       { "@type": "Country", name: "United States" },
@@ -113,8 +115,8 @@ export function WebsiteSchema() {
   const schema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "CodersHive",
-    url: "https://codershive.in",
+    name: companyInfo.name,
+    url: companyInfo.website,
     potentialAction: {
       "@type": "SearchAction",
       target: "https://codershive.in/search?q={search_term_string}",

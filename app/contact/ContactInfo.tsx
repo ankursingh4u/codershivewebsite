@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { companyInfo } from "@/lib/company-info";
 
 const contactDetails = [
   {
@@ -21,8 +22,8 @@ const contactDetails = [
       </svg>
     ),
     label: "Registered Office",
-    value: "248 Hathi Khera, Guru Bhog Aata Factory, Khsra Nm 1003, Hari Kripa, Ajmer, Rajasthan, 305001",
-    href: "https://maps.google.com/?q=Ajmer,Rajasthan,305001",
+    value: companyInfo.registeredOffice,
+    href: companyInfo.mapUrl,
   },
   {
     icon: (
@@ -36,8 +37,8 @@ const contactDetails = [
       </svg>
     ),
     label: "Phone",
-    value: "+91 82792 87761",
-    href: "tel:+918279287761",
+    value: companyInfo.phone,
+    href: companyInfo.phoneHref,
   },
   {
     icon: (
@@ -51,8 +52,8 @@ const contactDetails = [
       </svg>
     ),
     label: "Email",
-    value: "hello@codershive.in",
-    href: "mailto:hello@codershive.in",
+    value: companyInfo.email,
+    href: `mailto:${companyInfo.email}`,
   },
   {
     icon: (
@@ -66,7 +67,7 @@ const contactDetails = [
       </svg>
     ),
     label: "GST No",
-    value: "08AATFC5639C1Z8",
+    value: companyInfo.gst,
     href: "#",
   },
 ];

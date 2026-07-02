@@ -18,6 +18,7 @@ const navigationItems = [
       { name: "International Marketing", href: "/global-launchpad#marketing" },
     ],
   },
+  { name: "Internships", href: "/internships" },
   { name: "Contact", href: "/contact" },
 ];
 
